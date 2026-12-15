@@ -1,5 +1,12 @@
 # Declarative Gradle - VSCode Extension
 
+> [!WARNING]
+> This repository is archived. It holds the VS Code extension for DCL.
+>
+> In the new design of Declarative Gradle, DCL, the Declarative Configuration Language, is replaced by XDL, and DCL is removed in Gradle 10.0. XDL is documented on https://declarative.gradle.org/.
+>
+> For the VS Code extension for XDL, see [VS Code](https://declarative.gradle.org/tools/editors/vscode/).
+
 > [!WARNING]  
 > This extension is in early development and is not yet ready for general use.
 
